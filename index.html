@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script
+      src="https://kit.fontawesome.com/0e1631663d.js"
+      crossorigin="anonymous"
+    ></script>
+    <title>My Links</title>
+    <style>
+      body {
+        font-family: "Arial", sans-serif;
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(135deg, #eab676, #8fa31e);
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .container {
+        background: white;
+        padding: 40px 25px;
+        border-radius: 20px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        text-align: center;
+        width: 90%;
+        max-width: 400px;
+      }
+
+      .profile-pic {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 4px solid #8fa31e;
+        margin-bottom: 15px;
+      }
+
+      h1 {
+        font-size: 1.8rem;
+        margin: 10px 0;
+        color: #333;
+      }
+
+      p {
+        color: #666;
+        margin-bottom: 25px;
+      }
+
+      .link {
+        display: block;
+        margin: 12px auto;
+        padding: 15px;
+        width: 85%;
+        background: #8fa31e;
+        color: white;
+        font-weight: bold;
+        text-decoration: none;
+        border-radius: 12px;
+        transition: transform 0.2s, background 0.3s;
+      }
+
+      .link:hover {
+        background: #eab676;
+        transform: scale(1.05);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <img
+        class="profile-pic"
+        src="assets/TheCoziestCassProfilePic.PNG"
+        alt="Profile Picture"
+      />
+      <h1>@thecoziestcass</h1>
+      <p>📫 thecoziestcass@gmail.com</p>
+
+      <div class="button-container">
+        <a
+          class="link"
+          href="https://www.youtube.com/channel/UCVVu8QbiQY-LpWISB5H1gwQ"
+          target="_blank"
+          ><i class="fa-brands fa-youtube"></i> YouTube</a
+        >
+      </div>
+      <div class="button-container">
+        <a
+          class="link"
+          href="https://github.com/thecoziestcass"
+          target="_blank"
+        >
+          <i class="fa-brands fa-github"></i> GitHub</a
+        >
+      </div>
+    </div>
+  </body>
+</html>
